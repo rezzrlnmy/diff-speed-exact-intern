@@ -1,11 +1,12 @@
 # diff-speed — faster exact makefun-diff
 
 Lossless reimplementation of make.fun's `makefun-diff/1` line-diff patcher.
-The search intern identical lines once, so Myers compares integers instead of strings.
-Output is byte-for-byte identical to the house implementation on the practice set.
+Identical lines are interned once so Myers compares integers instead of strings.
 
-Built for https://make.fun/bounty/diff-speed-01-run-20261126
+Run: `node main.ts` with `MAKEFUN_INPUT_DIR` and `MAKEFUN_OUTPUT_DIR` set.
 
-![competition](https://make.fun/badge/diff-speed-01-run-20261126.svg)
-![rank](https://make.fun/badge/diff-speed-01-run-20261126/rezzrlnmy/diff-speed-exact-intern/rank.svg)
-![reward](https://make.fun/badge/diff-speed-01-run-20261126/rezzrlnmy/diff-speed-exact-intern/reward.svg)
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/rezzrlnmy/diff-speed-exact-intern/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/rezzrlnmy/diff-speed-exact-intern/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
+Bounty: https://make.fun/bounty/diff-speed-01-run-20261126
